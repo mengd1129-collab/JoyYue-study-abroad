@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joy悦留学 · 朋友圈九宫格</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background:#fff; display:flex; justify-content:center; padding:20px; }
+  .grid { width:660px; display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .cell { aspect-ratio:1/1; border-radius:12px; padding:16px; color:#fff; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+  .cell .big { font-size:34px; font-weight:800; line-height:1.1; }
+  .cell .t { font-size:16px; font-weight:700; margin-top:8px; }
+  .cell .d { font-size:12px; opacity:.95; margin-top:5px; line-height:1.4; }
+  .c1 { background:linear-gradient(135deg,#ff8a3d,#ff6b35); }
+  .c2 { background:linear-gradient(135deg,#ffa94d,#ff922b); }
+  .c3 { background:linear-gradient(135deg,#ffd43b,#fab005); color:#5c3b00; }
+  .c4 { background:linear-gradient(135deg,#ff922b,#e8590c); }
+  .c5 { background:linear-gradient(135deg,#ffa94d,#ff6b35); }
+  .c6 { background:linear-gradient(135deg,#ffd43b,#f08c00); color:#5c3b00; }
+  .c7 { background:linear-gradient(135deg,#ff8a3d,#e8590c); }
+  .c8 { background:linear-gradient(135deg,#ffc078,#ff922b); }
+  .c9 { background:linear-gradient(135deg,#e8590c,#c2410c); }
+  .hint { text-align:center; font-size:12px; color:#999; margin-top:14px; }
+  @media print { body{padding:0;} }
+</style>
+</head>
+<body>
+<div>
+  <div class="grid">
+    <div class="cell c1"><div class="big">悦</div><div class="t">悦见世界</div><div class="d">不止高考</div></div>
+    <div class="cell c2"><div class="big">≠</div><div class="t">海外本科</div><div class="d">不只是顶尖名校</div></div>
+    <div class="cell c3"><div class="big">成绩</div><div class="t">高中成绩</div><div class="d">+语言就能申</div></div>
+    <div class="cell c4"><div class="big">7国</div><div class="t">美英澳加</div><div class="d">新港欧任选</div></div>
+    <div class="cell c5"><div class="big">双保险</div><div class="t">高考+申请</div><div class="d">同步准备更稳</div></div>
+    <div class="cell c6"><div class="big">工签</div><div class="t">毕业可留</div><div class="d">澳加港最友好</div></div>
+    <div class="cell c7"><div class="big">76+</div><div class="t">优质院校</div><div class="d">非顶尖但靠谱</div></div>
+    <div class="cell c8"><div class="big">透明</div><div class="t">不保录</div><div class="d">文书原创·价透明</div></div>
+    <div class="cell c9"><div class="big">免费</div><div class="t">升学评估</div><div class="d">皖北本地工作室</div></div>
+  </div>
+  <div class="hint">截图保存 9 张 · 发朋友圈/家长群 · 配文：「在皖北，除了高考还能这样上大学 →」</div>
+</div>
+</body>
+</html>
